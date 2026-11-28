@@ -10,9 +10,9 @@ data.
 
 ## Installing (Development version)
 ```{bash}
-git clone https://github.com/weng-lab/TwoBit.git
+#--recursive also gets the cppSetupTools submodule (configure.py and setup.py fetch it too if it's missing)
+git clone --recursive -b develop https://github.com/nickjhathaway/TwoBit.git
 cd TwoBit
-git checkout -b develop origin/develop #switch to develop branch
 #configure, defaults to gcc/g++ on Linux and clang on macOS, set CC and CXX to use another compiler (e.g. CC=gcc-13 CXX=g++-13)
 ./configure.py 
 #download cppitertools, cppprogutils
