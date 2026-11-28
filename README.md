@@ -13,8 +13,8 @@ data.
 git clone https://github.com/weng-lab/TwoBit.git
 cd TwoBit
 git checkout -b develop origin/develop #switch to develop branch
-#configure, compiler can be set or environmental CC and CXX will be used
-CC=gcc-7 CXX=g++-7 ./configure.py 
+#configure, defaults to gcc/g++ on Linux and clang on macOS, set CC and CXX to use another compiler (e.g. CC=gcc-13 CXX=g++-13)
+./configure.py 
 #download cppitertools, cppprogutils
 ./setup.py --compfile compfile.mk --outMakefile makefile-common.mk #compfile.mk created by configure
 #compile
